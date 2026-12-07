@@ -1,0 +1,7 @@
+{
+  "name": "sst-hello",
+  "private": true,
+  "devDependencies": {
+    "sst": "4.17.2"
+  }
+}

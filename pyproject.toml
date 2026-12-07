@@ -1,0 +1,3 @@
+# uv-työtila. SST vaatii, että Python-funktio on uv-työtilan sisällä.
+[tool.uv.workspace]
+members = ["api"]
